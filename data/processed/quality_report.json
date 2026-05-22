@@ -1,0 +1,125 @@
+{
+  "pipeline_version": "2.2",
+  "run_timestamp": "2026-05-21T04:48:37Z",
+  "schema_target": "Target_Schema.pdf v2.1",
+  "summary": {
+    "total_raw_rows": 18736,
+    "total_cleaned_rows": 18736,
+    "total_flagged_rows": 13706,
+    "total_clean_unflagged": 5030,
+    "core_fields_complete": 15020,
+    "core_completeness_pct": 80.17
+  },
+  "amount_stats_inr": {
+    "mean": 24627830.62,
+    "median": 320000.0,
+    "min": -30324000.0,
+    "max": 2340800000.0,
+    "total_inr": 390129464814.59,
+    "null_count": 2895
+  },
+  "currency_distribution": {
+    "INR": 6731,
+    "USD": 5801,
+    "EUR": 1480,
+    "GBP": 1440,
+    "SGD": 733,
+    "AED": 678,
+    "MYR": 196,
+    "CAD": 193,
+    "QAR": 182,
+    "AUD": 181,
+    "JPY": 158
+  },
+  "department_distribution": {
+    "Finance": 1170,
+    "Legal": 1158,
+    "DevOps": 1144,
+    "Engineering": 1141,
+    "Product": 1140,
+    "IT": 1138,
+    "Design": 1136,
+    "Operations": 1122,
+    "HR": 1111,
+    "Customer Success": 1090,
+    "Marketing": 1087,
+    "Sales": 1073,
+    "Security": 1069,
+    "QA": 1064,
+    "Data Science": 1061,
+    "Business Development": 1025,
+    "Research": 1006
+  },
+  "flag_reason_breakdown": {
+    "Submission date >1 day before txn date": 5344,
+    "Future-dated transaction": 3712,
+    "Amount pending/unknown (sentinel value)": 2895,
+    "Amount exceeds ₹1Cr threshold": 2463,
+    "Personal expense detected": 1754,
+    "Negative amount (credit/reversal)": 1524,
+    "INR converted using approximate (non-RBI) rate": 910,
+    "Notes indicate issue": 510,
+    "Missing txn_date": 485,
+    "Missing vendor (not inferable)": 465,
+    "Duplicate transaction": 2
+  },
+  "data_quality_issues": {
+    "missing_txn_date": 485,
+    "amount_sentinels": 2895,
+    "unparseable_amounts": 0,
+    "missing_vendor": 465,
+    "duplicate_transactions": 2,
+    "personal_expenses": 1754,
+    "vendor_inferred_from_desc": 30,
+    "approximate_rate_currencies": 910,
+    "future_dated": 3712,
+    "negative_amounts": 1524,
+    "submission_before_txn": 5344
+  },
+  "exchange_rates_applied": {
+    "USD": {
+      "rate": 83.5,
+      "source": "RBI_REFERENCE"
+    },
+    "EUR": {
+      "rate": 91.2,
+      "source": "RBI_REFERENCE"
+    },
+    "GBP": {
+      "rate": 106.4,
+      "source": "RBI_REFERENCE"
+    },
+    "SGD": {
+      "rate": 62.3,
+      "source": "RBI_REFERENCE"
+    },
+    "AED": {
+      "rate": 22.73,
+      "source": "RBI_REFERENCE"
+    },
+    "INR": {
+      "rate": 1.0,
+      "source": "RBI_REFERENCE"
+    },
+    "JPY": {
+      "rate": 0.56,
+      "source": "APPROXIMATE"
+    },
+    "MYR": {
+      "rate": 19.2,
+      "source": "APPROXIMATE"
+    },
+    "AUD": {
+      "rate": 54.3,
+      "source": "APPROXIMATE"
+    },
+    "CAD": {
+      "rate": 61.8,
+      "source": "APPROXIMATE"
+    },
+    "QAR": {
+      "rate": 22.9,
+      "source": "APPROXIMATE"
+    }
+  }
+}
